@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+    width: 350px;
+    margin: auto;
+    padding-top: 100px;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+h1 {
+    color: black;
+    font-size:25px;
+    margin-bottom: 20px;
+}
+main {
+    padding: 15px;
+    margin-top: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #86ade0;
+    color: black;
+    width: 350px
+}
+
+select, input {
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    width:100%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+form {
+display: flex;
+flex-direction: column;
+}
+
+label {
+text-align: left;
+font-size: 14px;
+margin-bottom: 6px;
+}
+
+ /* == Remove as setas input == */
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* Remove as setas do input number no Chrome, Edge e Safari */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+-webkit-appearance: none;
+margin: 0;
+}
+
+/* == Botão == */
+button {
+    margin-top: 10px;
+    padding: 10px 12px;
+    font-size: 16px;
+    background-color: #be7e07;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%;
+    /*margin-bottom: 10px;*/
+    align-self: center;
+}
+/* == Efeito ao passar o mouse == */
+button:hover {
+    background-color: #c9442c;
+}
+
+#resumo {
+margin-top: 20px;
+}
+
+#resumo p {
+margin: 10px 0;
+}
+
+.total {
+font-weight: bold;
+border-top: 2px solid black;
+padding-top: 10px;
+}
+
+.mensagem {
+min-height: 20px;
+margin-top: 8px;
+font-size: 14px;
+font-weight: bold;
+}
+
+.mensagem.erro {
+color: #8b0000;
+}
+
+.mensagem.sucesso {
+color: #04862b;
+}
